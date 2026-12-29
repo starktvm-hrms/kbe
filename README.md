@@ -1,6 +1,8 @@
 # Kerala Blog Express portal
 
-Tracks Kerala Blog Express editions: tasks counted back from the trip date, creators, visas, flights, budget, itinerary, paid campaign, risks and contacts.
+A step-by-step tracker for Kerala Blog Express editions: which step we are on, what to do now, who owns it and what is blocked. Creators, budget, itinerary, ads and contacts sit beside the steps.
+
+The plan itself is in `steps.js`: 23 steps in five stages, each with a checklist and a finish line.
 
 A static site (GitHub Pages) with its data in Supabase, behind a login. **This repository is public: never commit campaign data, budgets, contacts or passwords.**
 
